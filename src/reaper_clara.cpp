@@ -166,7 +166,12 @@ bool handleCommand(KbdSectionInfo* section, int command, int val, int valHw, int
 			command <= CMD_MOMENTARILY_SET_OVERRIDE_TO_ALT16) {
 		return false;
 	}
-	_outputMessage(kbd_getTextFromCmd(command, section));
+	const char* text = kbd_getTextFromCmd(command, section);
+	string name = text ? text : "";
+	if (name.rfind("Script: ", 0) == 0) {
+		name.erase(0, 8);
+	}
+	_outputMessage(name);
 	return true;
 }
 

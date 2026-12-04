@@ -1,0 +1,5 @@
+KEY 25 123 _CLARA_SHORTCUTHELP 0		 # Main : Ctrl+Alt+F12 : Clara: Toggle shortcut help
+KEY 25 123 _CLARA_SHORTCUTHELP 100		 # Main (alt recording) : Ctrl+Alt+F12 : Clara: Toggle shortcut help
+KEY 25 123 _CLARA_SHORTCUTHELP 1		 # Main (alt-1) : Ctrl+Alt+F12 : Clara: Toggle shortcut help
+KEY 25 123 _CLARA_SHORTCUTHELP 2		 # Main (alt-2) : Ctrl+Alt+F12 : Clara: Toggle shortcut help
+KEY 25 123 _CLARA_SHORTCUTHELP 3		 # Main (alt-3) : Ctrl+Alt+F12 : Clara: Toggle shortcut help
